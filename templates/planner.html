@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Planner | StudyFlow Pro</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">StudyFlow Pro</div>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/dashboard">Dashboard</a></li>
+        <li><a href="/subjects">Subjects</a></li>
+    </ul>
+</nav>
+
+
+<section class="planner">
+
+    <h1>📅 Study Planner</h1>
+
+    <div class="stats">
+    <h3>📋 Total Tasks: <span id="total">2</span></h3>
+    <h3>✅ Completed: <span id="completed">0</span></h3>
+    <h3>⌛ Pending: <span id="pending">2</span></h3>
+</div>
+
+
+    <div class="planner-box">
+
+        <input type="text" id="task" placeholder="Enter Task">
+
+
+        <select id="subject">
+            <option>Java</option>
+            <option>Python</option>
+            <option>OOP</option>
+            <option>DBMS</option>
+        </select>
+
+
+        <input type="time" id="time">
+
+
+        <button onclick="addTask()">Add Task</button>
+
+    </div>
+
+
+
+    <div class="task-list" id="task-list">
+
+        <h2>Today's Tasks</h2>
+
+
+        <div class="task">
+            ☕ Complete Java Programs
+        </div>
+
+
+        <div class="task">
+            🐍 Practice Python
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>

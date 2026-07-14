@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subjects | StudyFlow Pro</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">StudyFlow Pro</div>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/dashboard">Dashboard</a></li>
+        <li><a href="/planner">Planner</a></li>
+        <li><a href="/login">Login</a></li>
+    </ul>
+</nav>
+
+
+<section class="subjects">
+
+    <h1>My Subjects</h1>
+
+    <div class="cards">
+
+        <a href="/java" class="card-link">
+            <div class="card">
+                <h2>☕ Java</h2>
+                <p>Programs, Notes, MCQ and Practice</p>
+            </div>
+        </a>
+
+
+        <a href="/python" class="card-link">
+            <div class="card">
+                <h2>🐍 Python</h2>
+                <p>Basics, Projects and Practice</p>
+            </div>
+        </a>
+
+
+        <a href="/oop" class="card-link">
+            <div class="card">
+                <h2>⚙️ OOP</h2>
+                <p>Concepts, Examples and Revision</p>
+            </div>
+        </a>
+
+
+        <a href="/dbms" class="card-link">
+            <div class="card">
+                <h2>🗄️ DBMS</h2>
+                <p>SQL, ER Diagram and Queries</p>
+            </div>
+        </a>
+
+    </div>
+
+</section>
+
+</body>
+</html>
